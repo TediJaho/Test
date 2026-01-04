@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://www.nytimes.com/games-assets/v2/metadata/wordle-favicon.ico?v=v2308161500" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Gjeje fjalën e fshehur në 6 përpjekje." />
+    <title>Fjalëz - Wordle Shqip</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+    <style>
+      /* Custom Fonts */
+      @import url('https://fonts.googleapis.com/css2?family=Clear+Sans:wght@400;500;700&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Karnak+Pro:wght@700&display=swap'); /* Fallback approximation */
+
+      body {
+        font-family: 'Clear Sans', 'Helvetica Neue', Arial, sans-serif;
+        touch-action: manipulation; /* Improves touch response delay */
+      }
+      
+      .font-serif-header {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+
+      /* Animations */
+      @keyframes pop {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+      }
+      
+      .animate-pop {
+        animation: pop 0.1s ease-in-out;
+      }
+
+      @keyframes flip {
+        0% { transform: rotateX(0); background-color: transparent; border-color: #878a8c; }
+        45% { transform: rotateX(90deg); background-color: transparent; border-color: #878a8c; }
+        55% { transform: rotateX(90deg); }
+        100% { transform: rotateX(0); }
+      }
+
+      .animate-flip {
+        animation: flip 0.6s ease-in forwards;
+      }
+
+      @keyframes shake {
+        10%, 90% { transform: translateX(-1px); }
+        20%, 80% { transform: translateX(2px); }
+        30%, 50%, 70% { transform: translateX(-4px); }
+        40%, 60% { transform: translateX(4px); }
+      }
+
+      .animate-shake {
+        animation: shake 0.6s ease-in-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-white dark:bg-[#121213] text-black dark:text-white h-full overflow-hidden transition-colors duration-300">
+    <div id="root" class="h-full flex flex-col"></div>
+    <script type="module" src="/indeks.tsx"></script>
+  </body>
+</html>

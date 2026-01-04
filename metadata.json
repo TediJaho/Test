@@ -1,0 +1,5 @@
+{
+  "name": "Fjalëz - Albanian Wordle",
+  "description": "A 1-to-1 replica of Wordle localized in Albanian with Daily and Practice modes.",
+  "requestFramePermissions": []
+}
